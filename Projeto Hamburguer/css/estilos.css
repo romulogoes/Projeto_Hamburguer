@@ -1,0 +1,67 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+
+body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.topo{
+  text-align: center;
+  padding: 20px;
+}
+
+.topo h1{
+  margin-right: 300px;
+  display: inline-block;
+}
+
+.topo a{
+  font-size: 18px;
+  font-weight: 600;
+  color: black;
+  margin-right: 10px;
+  
+}
+
+.container-banner{
+  background-image: url(../img/Figura1_Exemplo-pratico.jpg);
+  min-width: calc(100vh - 263px);
+  background-size: cover;
+  background-position: center;
+  padding: 80px;
+}
+
+.container-banner div{
+  color: wheat;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.container-banner div h2{
+  font-size: 300px;
+  opacity: 60%;
+  font-family: Verdana, sans-serif;
+}
+
+.container-banner div p{
+  font-size: 100px;
+  margin-bottom: 50px;
+  opacity: 80%;
+  font-family: Verdana, sans-serif;
+}
+
+.container-banner div a{
+  border: 2px solid white;
+  opacity: 70%;
+  background-color: black;
+  color: white;
+  font-weight: 600;
+  font-size: 20px;
+  padding: 5px 20px;
+  text-decoration: none;
+  border-radius: 25px;
+  margin-right: 10px;
+  
+}
